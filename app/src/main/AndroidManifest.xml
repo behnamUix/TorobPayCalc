@@ -4,7 +4,7 @@
     <application
         android:allowBackup="false"
         android:icon="@drawable/logo"
-        android:label="ماشین‌حساب ترب‌ پی"
+        android:label="TorobPayCalc"
         android:roundIcon="@drawable/logo"
         android:supportsRtl="true"
         android:theme="@style/Theme.TorobPay">

@@ -5,6 +5,8 @@
 ![Architecture](https://img.shields.io/badge/Architecture-Hybrid%20WebView-orange.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 
+[![Download APK](https://img.shields.io/badge/📥%20Download-TorobPayCalc.apk-success?style=for-the-badge&logo=android)](https://github.com/behnamUix/TorobPayCalc/raw/main/apk/TorobPayCalc.apk)
+
 اپلیکیشن اندرویدی **ماشین‌حساب ترب‌پی (PayCalc)** ابزاری اختصاصی، دقیق و سریع برای فروشندگان و پذیرندگان ترب‌پی است. این برنامه به فروشندگان کمک می‌کند با وارد کردن **مبلغ خالص درخواستی (مبلغ هدف)**، نرخ **کارمزد** و **مالیات**، قیمت نهایی فروش را به‌صورت هوشمند و مطابق قوانین مالیاتی و محاسباتی ترب‌پی محاسبه نمایند.
 
 ---
